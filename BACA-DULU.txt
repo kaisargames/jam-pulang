@@ -1,0 +1,9 @@
+JAM PULANG
+Bab I · Tutup Mata
+
+Sajikan seluruh isi folder ini dari server statis HTTPS yang mendukung MIME application/wasm. Buka index.html dari alamat server.
+
+A / D atau panah untuk bergerak. E untuk berinteraksi. Shift untuk berlari, Spasi untuk menahan napas. Di kolong, Q memutar kaset saat penjaga berburu. Esc untuk jeda, catatan dan rekaman. Di buku, gunakan panah dan Enter untuk memilih dan mengonfirmasi. Pilih Lanjutkan untuk kembali ke titik simpan terakhir.
+
+Godot Engine 4.8 · Courier Prime · Special Elite · Reenie Beanie
+Lisensi tersedia di folder licenses.
